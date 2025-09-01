@@ -1,0 +1,36 @@
+html {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 12pt;
+}
+
+body{
+    background-color: rgb(20, 20, 20);
+    color:aliceblue
+}
+
+.judul{
+    text-align: center;
+    background-color: rgb(2, 78, 53);
+}
+
+.isi{
+    border-radius: 8px;
+    background-color: rgb(35, 35, 35);
+    margin: 15px;
+    padding: 8px;
+}
+
+.tombol{
+    background-color: yellow;
+    width: 170px;
+    height: 70px;
+    margin: 20px auto;
+    border-radius: 10px;
+    color: blue;
+    font-size: 16pt;
+    font-family: Verdana, Arial, sans-serif;
+    font-weight: 800;
+    border: none;
+    cursor: pointer;
+    display: block;
+}
